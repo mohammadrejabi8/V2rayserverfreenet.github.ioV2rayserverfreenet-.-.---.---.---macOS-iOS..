@@ -1,1 +1,1 @@
-# V2rayserverfreenet.github.ioV2rayserverfreenet-.-.---.---.---macOS-iOS..
+#freenet_v.github.ioconfig-.-.---.---.---macOS-iOS..
